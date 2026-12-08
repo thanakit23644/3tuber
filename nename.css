@@ -1,0 +1,104 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    min-height: 100vh;
+    font-family: "Kanit", "Noto Sans Thai", sans-serif;
+    color: #ff0000;
+    background:
+      radial-gradient(circle at 20% 15%, rgba(255, 0, 0, 0.35), transparent 45%),
+      radial-gradient(circle at 80% 75%, rgba(69, 10, 10, 0.45), transparent 50%),
+      linear-gradient(180deg, #09090b 0%, #160709 60%, #050506 100%);
+    padding: 36px 20px;
+    line-height: 1.7;
+  }
+  
+  
+  .page-wrapper {
+    max-width: 1050px;
+    margin: 0 auto;
+    display: flex;
+    gap: 28px;
+    align-items: flex-start;
+    background: rgba(15, 10, 12, 0.86);
+    border: 1px solid rgba(220, 38, 38, 0.28);
+    border-radius: 14px;
+    padding: 28px;
+    box-shadow:
+      0 20px 50px rgba(0, 0, 0, 0.85),
+      0 0 30px rgba(153, 27, 27, 0.16);
+  }
+  
+  .left-side {
+    flex: 1;
+    min-width: 0;
+  }
+  
+  
+  h2, h3, .section-title {
+    color: #f87171;
+    letter-spacing: 0.5px;
+    margin-top: 22px;
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid rgba(220, 38, 38, 0.3);
+    text-shadow: 0 0 12px rgba(220, 38, 38, 0.35);
+  }
+  
+  p {
+    margin-bottom: 8px;
+    color: #d4d4d8;
+  }
+  
+  b, strong {
+    color: #ff8c8c;
+  }
+  
+  
+  .right-side {
+    width: 280px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(24, 9, 11, 0.9);
+    border: 1px solid rgba(239, 68, 68, 0.35);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: inset 0 0 25px rgba(0, 0, 0, 0.7);
+  }
+  
+  .Profile-img {
+    width: 210px;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 12px; /* เปลี่ยนเป็น 50% ถ้าอยากได้ทรงกลม */
+    border: 2px solid #4e4e4e;
+    box-shadow:
+      0 0 20px rgba(122, 122, 122, 0.45),
+      0 12px 24px rgba(0, 0, 0, 0.8);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  }
+  
+  .Profile-img:hover {
+    transform: scale(1.03);
+    border-color: #ff0000;
+    box-shadow:
+      0 0 28px rgba(0, 255, 76, 0.7),
+      0 14px 28px rgba(0, 60, 255, 0.9);
+  }
+  
+  @media (max-width: 768px) {
+    .page-wrapper {
+      flex-direction: column-reverse;
+      align-items: center;
+      padding: 20px;
+    }
+  
+    .right-side {
+      width: 100%;
+    }
+  }
